@@ -1,79 +1,64 @@
 # Getting Started
 
-## What you need
+About five minutes. You need an email address, and either an [intervals.icu](https://intervals.icu) account or some .fit files from your bike computer, watch or Zwift.
 
-- An **intervals.icu account** and its **API key** (intervals.icu → Settings → *Developer Settings* → API key), **or** no intervals.icu at all: Cirmolo can keep your activities itself, from .fit files you upload (see [[Without intervals.icu|Without intervals icu]]).
-- A browser. Open https://cycling-track.pages.dev/ (or your own copy, see [[Self-Hosting]]).
+## 1. Create your account
 
-> Tested so far in Firefox/Zen (Ubuntu) and Chromium at phone size. iOS, macOS and Windows should work the same way but haven't been tested yet.
+1. Open **https://cycling-track.pages.dev/** in your browser.
+2. Tap **Create an account**, type your email and a password (at least 8 characters), and tap **Create account**.
+3. Forgot it later? **Forgot password?** on the same page sends a reset link.
 
-## Install it as an app
+## 2. Bring in your activities
 
-Open the Cirmolo address in the browser, then:
+Pick **one** of the two ways. You can switch later.
 
-### Ubuntu
+<img src="images/settings-data.png" width="300" alt="Settings → Data">
 
-| Browser | How |
+### A. With intervals.icu (recommended if you have it)
+
+1. On intervals.icu open **Settings → Developer Settings** and copy your **API key**.
+2. In Cirmolo open **Settings → Data**, paste the key under **intervals.icu → API key**, and tap **Save & connect**.
+3. It says "Connected to intervals.icu as *your name*". Your rides, wellness and calendar now come from intervals.icu, and what you save in Cirmolo goes back there.
+
+### B. Without intervals.icu
+
+1. Open **Settings → Data → No intervals.icu account?**
+2. Tick the box agreeing that Cirmolo stores your activities and health data in your account, then tap **Use Cirmolo without intervals.icu**.
+3. Tap **Choose files** under **Activity files** and pick your .fit files (or drop them on the box). Garmin, Wahoo and Zwift files all work; Zwift keeps them in `Documents/Zwift/Activities`. You can select hundreds at once.
+4. Open **Settings → General → Athlete** and type your weight, FTP, threshold heart rate and max heart rate. Leave FTP empty to let Cirmolo estimate it from your last 42 days. If you change these later, tap **Recalculate all activities**.
+
+Without intervals.icu, HRV can't come from your watch: type it in the morning check-in instead.
+
+## 3. Set the basics
+
+<img src="images/settings-general.png" width="300" alt="Settings → General">
+
+In **Settings → General**:
+
+- **Language**: English or Italiano (each device remembers its own).
+- **Main sport**: Cycling or Running. Your main sport grows the tree and shapes Analysis, Segments and the training focus. Other sports go to the garden. Nothing is lost when you switch.
+
+## 4. Install it on your phone and computer
+
+Installing gives Cirmolo its own icon and lets it work offline. It needs the `https://` address.
+
+| Device | How |
 |---|---|
-| **Zen** | Right-click the tab → **Add to Essentials**. It stays one click away in every workspace. |
-| **Firefox** | Right-click the tab → **Pin Tab**. |
-| **Chrome / Chromium** | The install icon at the right of the address bar → **Install**. Cirmolo opens in its own window and appears in the app launcher. |
+| **Android**, Chrome | Menu **⋮** → **Add to Home screen** → **Install** |
+| **Android**, Firefox | Menu **⋮** → **Add to Home screen** |
+| **iPhone / iPad** | In **Safari**: **Share** (square with arrow) → **Add to Home Screen** → **Add**. Use the icon, not a Safari tab: iOS may clear a website's storage after weeks without use. |
+| **Ubuntu / Windows / Mac**, Chrome or Edge | The install icon at the right of the address bar → **Install** |
+| **Mac**, Safari 14+ | **File → Add to Dock** |
+| **Firefox / Zen** on desktop | Firefox can't install web apps: right-click the tab → **Pin Tab** (Zen: **Add to Essentials**) |
 
-Firefox-based browsers can't install web apps as separate windows on Linux, so a pinned tab is the way. Offline use works the same.
+On every other device, just sign in with the same account: your key and settings follow you.
 
-### Android
+## 5. Let it analyse your climbs
 
-| Browser | How |
-|---|---|
-| **Chrome** | Menu **⋮** → **Add to Home screen** → **Install**. |
-| **Firefox** | Menu **⋮** → **Add to Home screen**. |
-
-Cirmolo then opens full-screen from its icon, like any app.
-
-### iOS (iPhone / iPad)
-
-1. Open the address in **Safari**.
-2. Tap **Share** (square with arrow) → **Add to Home Screen** → **Add**.
-3. Open Cirmolo from the new icon.
-
-Use the Home Screen icon rather than a Safari tab: iOS keeps Home Screen apps' storage more reliably than ordinary websites, which Safari may clear after a few weeks without use. If that ever happens, nothing is lost (see [[Your Data and Privacy]]).
-
-### macOS
-
-| Browser | How |
-|---|---|
-| **Safari** (macOS 14 Sonoma or later) | **File → Add to Dock**. |
-| **Chrome / Edge** | The install icon at the right of the address bar → **Install**. |
-| **Firefox** | Right-click the tab → **Pin Tab**. |
-
-### Windows
-
-| Browser | How |
-|---|---|
-| **Edge** | Menu **…** → **Apps** → **Install this site as an app**. Optionally pin it to the taskbar or Start. |
-| **Chrome** | The install icon at the right of the address bar → **Install**. |
-| **Firefox** | Right-click the tab → **Pin Tab**. |
-
-Installing needs an `https://` address; a local `http://` address can't be installed.
-
-## First run
-
-Cirmolo opens on **Sign in**.
-
-1. **Create account** with your email and a password (at least 8 characters). *Forgot password?* sends a reset link.
-2. **intervals.icu**: paste your API key → **Save & connect**. It shows "Connected to intervals.icu as *your name*". The key is saved in your account, so other devices pick it up when you sign in there.
-3. **Segment analysis**: choose how much history to analyse (1, 2, 5 years or all). The first time you open **Segments**, each outdoor activity is downloaded once and analysed on the device. More history takes longer, and on a phone it uses mobile data, so Wi-Fi is better for the first run.
-
-On every other device, just sign in with the same account.
-
-## Language
-
-Cirmolo is in English and Italian. It starts in the browser's language; change it in **Settings → Language** (each device remembers its own choice).
-
-## Main sport
-
-Cycling or running (Settings). The Tree grows from your main sport; the other sports go to [[The Garden]]. Trunk and crown still count all your training.
+Open **Segments** once while on Wi-Fi. The first time, every outdoor ride in the history you chose is downloaded and analysed on the device (Settings → Data → **Segment analysis** sets 1, 2 or 5 years, or all). After that only new rides are read. See [[Segments and Climbs]].
 
 ## Updates
 
-New versions reach every device by themselves: Cirmolo shows "New version available → Reload".
+New versions reach every device by themselves: Cirmolo shows **New version available → Reload**.
+
+Next: [[Getting Around]].

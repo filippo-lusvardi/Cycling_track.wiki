@@ -1,12 +1,36 @@
 # Gear
 
-**Gear** (find it under *All*, or type it) keeps your bikes and shoes, the kilometres on each, and their maintenance.
+**Gear** (under **All**, or type a bike's name) keeps your bikes and shoes, the kilometres on each, and their worn parts.
 
-- **Add** a bike (road, gravel, MTB, TT) or a pair of shoes. Choose what it's **used for**: road, gravel, MTB, indoor, e-bike, run. One gear can cover several kinds (a road bike for road and indoor rides, say), and each kind belongs to one gear at a time.
-- Activities count on the gear for their kind, unless you change it on the activity's page or by typing. Indoor rides count only on a gear used for indoor.
-- **Components** (chain, brakes…) keep their own kilometres since fitted. **Replaced** starts a new one and keeps the old in its history. **How long they last** compares the current one with past ones.
-- The drawn bike or shoe shows wear part by part; tap a part to open it. For shoes, the sole and midsole are the wearing part.
-- Log **washes**, **services** and **notes**. An optional **interval** per part shows quietly when it's nearly due or past it. Nothing is ever pushed to you.
-- **Retire** gear you no longer use (it keeps its days), or bring it **Back in use**.
+<img src="images/gear-list.png" width="300" alt="Gear">
 
-Typing works too. Saving: *lavato la bici*, *catena nuova*, *pastiglie posteriori cambiate ieri*, *tagliando canyon*, *nota canyon freno che fischia*, *uscita di ieri con la topstone*, *nuova bici Canyon Ultimate*. Reading: *km catena*, *km canyon*, *ultimo lavaggio*, *quando ho cambiato la catena*. A gear's name alone opens it. Every save can be undone.
+## Add a bike or shoes
+
+1. Tap **Add**, or type *new bike Ultimate* / *new shoes Pegasus* and tap **SAVE**.
+2. Choose what it's **used for**: road, gravel, MTB, indoor, e-bike or run. One bike can cover several (road and indoor, say); each kind belongs to one gear at a time.
+3. Set **in use since** and the km it already had, if it isn't new.
+
+From then on every activity of those kinds counts on it. To move one activity to another bike, change it on the activity's page (or type, in Italian, *uscita di ieri con la topstone*).
+
+## A bike's page
+
+<img src="images/gear-bike.png" width="280" alt="A bike"> <img src="images/gear-parts.png" width="280" alt="How long they last">
+
+- **The bike**: the drawing shows each part's wear (green in use, orange nearly due, red past it, grey not followed). **Tap a part** to see it, or to start following it.
+- **How long they last**: each part's km against its interval, with faint lines for the ones before it.
+- **Log**: washes, replacements, services and notes, each with the bike's km at the time. **+ Add** writes one.
+- **Edit**, **Retire** (it keeps its history) and **Delete** at the top.
+
+Shoes work the same way, with the sole and midsole as the part that wears.
+
+## Do it by typing
+
+| Type | Saves |
+|---|---|
+| *washed the bike* | a wash |
+| *chain new*, *rear pads changed yesterday* | a replacement (the old part goes into the history) |
+| *service* + the bike's name | a service |
+| *note* + the bike's name + the note | a note |
+| *km chain*, *last wash* | nothing: shows the answer |
+
+Every save shows what it will do first, and can be undone.

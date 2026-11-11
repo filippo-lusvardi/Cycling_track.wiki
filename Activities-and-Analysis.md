@@ -1,28 +1,75 @@
 # Activities and Analysis
 
-## Activity pages
+## Open an activity
 
-Each activity has its numbers (time, distance, power or pace, heart rate, load, Decoupling), its charts and intervals, and the map with elevation and climbs. Also:
+Tap a branch on [[The Tree]], a row in **Activities** (type *activities*), a day in the Calendar, or type its name or day (*yesterday*, *last run*).
 
-- **How did it feel?**, from Strong to Weak (see [[The Tree]]).
-- **Brioches** eaten on the ride, with **One more** / **One less**.
-- **Segments on this activity**: star a climb, or mark a segment by its start and finish (see [[Segments and Climbs]]).
-- **Splits** for runs: each kilometre's pace, net climb and heart rate, leaving out stops. With a threshold pace, each bar takes the colour of its zone, measured on grade-adjusted pace like the zones panel.
-- **Gear**: which bike or shoes it counts on (see [[Gear]]).
-- Delete an uploaded activity here if it was wrong (only without intervals.icu).
+<img src="images/activity-top.png" width="300" alt="An activity's page">
 
-## Calendar
+From the top:
 
-The Calendar shows done and planned sessions, races and ill or injured days. On a day: **Plan a workout**, **Add race**, or *Log workout*. Planned workouts show as blocks in the Calendar and on the Tree.
+1. **How did it feel?** Tap **Strong**, **Good**, **Normal**, **Poor** or **Weak**. It counts in tomorrow's readiness.
+
+   <img src="images/activity-feel.png" width="340" alt="How did it feel">
+
+2. **The numbers**: distance, moving time, elevation, load, power (average, normalized, W/kg), intensity, heart rate, speed, cadence, Decoupling, calories.
+3. **Distribution**: minutes in each power or heart-rate band, and the time in each zone.
+
+   <img src="images/activity-zones.png" width="340" alt="Zones">
+
+4. **Map, elevation & climbs**: the route, its gradient profile and every climb on it, with its category, length, grade, time and power. Tap the ☆ to star a climb, or **+ Segment** to mark your own stretch.
+5. **Segments on this activity**: the climbs you've ridden before, with your time and a 🏆 **PR** badge when it's your best.
+
+   <img src="images/activity-segments.png" width="340" alt="Segments on this activity">
+
+6. **Brioches**: what the ride burned, what you ate (**One more** / **One less**, or type *2 brioches*) and what to eat next time.
+
+   <img src="images/activity-brioches.png" width="340" alt="Brioches">
+
+7. **Charts**: power, heart rate, speed, cadence and altitude over time, and the intervals.
+8. **Gear**: which bike or shoes it counts on (see [[Gear]]).
+
+For runs there's also **Splits**: each kilometre's pace, climb and heart rate, coloured by zone.
+
+<img src="images/run-splits.png" width="340" alt="Run splits">
+
+### Customize the page
+
+Tap **Customize** at the top to choose which sections and numbers show, in what order, and which start closed. Rides, runs, days, weeks and months each keep their own layout, on every device.
+
+## The Calendar
+
+Type *calendar* or *what's planned*. **Week** or **Month** at the top, the arrows to move, **Today** to come back. Each day shows its activities and planned sessions, coloured by load.
+
+<img src="images/calendar.png" width="280" alt="Calendar"> <img src="images/calendar-day.png" width="280" alt="A day">
+
+Tap a day for its sheet, with four tabs:
+
+- **Activities**: what you did and what's planned, with each workout's blocks. **Plan a workout** adds one; **Remove** takes a planned one off.
+- **Body**: weight, sleep, HRV and check-in for that day.
+- **Log workout**: an activity without a file (time and effort), or upload a .fit file.
+- **Race**: add a race (name, A/B/C priority, discipline, kind).
 
 ## Recaps
 
-Type a stretch of time (*sabato*, *ultimi 10 giorni*, *ottobre*, *2025*), or tap a week's branch or a month's name on the Tree. A recap shows what happened, how the body was and what's planned, with arrows to the stretch before or after.
+A recap tells the story of a stretch of time: time, rest days, distance, climbing, compared with the stretch before, then each sport, your body (sleep, HRV, fitness, load), intensity and every activity.
+
+<img src="images/recap.png" width="300" alt="A recap">
+
+Open one by typing a stretch of time (*yesterday*, *last week*, *october*, *2025*), or by tapping a week or a month on the tree. The arrows at the top go to the stretch before or after.
 
 ## Analysis
 
-Fitness, fatigue and form, load, power and pace curves, eFTP, Durability, sleep, HRV, weight and more. **Zones** shows power and heart rate for cycling, pace and heart rate for running. **Body** (weight and composition) is a view of Analysis. Typing a chart's name opens that chart alone, and you can also say what to draw: hours, climbing, load, best power, weight or sleep, by day, week or month (see [[Getting Around]]).
+Type *analysis*. Three tabs:
 
-## Your own pages
+<img src="images/analysis.png" width="300" alt="Analysis">
 
-Recap and activity pages have **Customize**: choose which sections and numbers show, in what order, and what stays closed. A day, a week, a month, a longer stretch and each sport keep their own layout, which follows your account.
+- **Training**: fitness, fatigue and form over 42 days to a year, ramp rate, the power curve, eFTP over the year, Durability (how much power you keep after hours of work), intensity distribution and its pattern (pyramidal, polarized…).
+- **Body**: weight, body fat, sleep and HRV.
+- **Zones**: your power, heart-rate (and for runs, pace) zones.
+
+## Draw any chart
+
+Type what you want to see: *hours by week*, *climbing by month*, *weight*, *best power*, *sleep*. The row shows a small chart; tap **Open the chart** for the full page. Change **Day / Week / Month**, the year, or compare (*vs hrv*) from the chips.
+
+<img src="images/chart.png" width="300" alt="A chart">

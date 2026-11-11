@@ -1,42 +1,60 @@
 # Workouts
 
-**Workouts** (type *allenamenti*, or find it under *All*) is your workout library, one for each sport. With intervals.icu it's your real intervals.icu library, and new workouts go in a *Cirmolo* folder there. Without it, the library is kept in your account.
+## What should I do today?
 
-## Writing steps
+Type *what should I do today*, or open **Suggest** from *All*. Cirmolo picks a real workout from how ready you are, the block you're in and what's already planned, and says why. Below it are easier or shorter alternatives.
 
-Write steps in the intervals.icu builder's syntax and the blocks draw as you type:
+<img src="images/suggest.png" width="300" alt="Today's suggestion">
+
+Tap **Put on the calendar** to plan it.
+
+## Your library
+
+Type *workouts*. **Cycling / Running** at the top. **Your library** holds your own workouts (with intervals.icu it's your intervals.icu library, in a *Cirmolo* folder). **Starter workouts** below are ready to copy, grouped by kind.
+
+<img src="images/workouts.png" width="300" alt="Workouts">
+
+### Write a workout
+
+1. Tap **New workout**.
+2. Give it a **Name** and choose Cycling or Running.
+3. Write the **Steps**, one per line, starting with `-`: a time, then a target. A line like `Main set 4x` repeats the steps below it up to the next blank line.
+4. The blocks draw as you type, with the duration and load. **Save**.
+
+<img src="images/workout-editor.png" width="300" alt="Writing a workout">
 
 ```
 Warmup
 - 15m Ramp 50-75%
 
-Main set 5x
-- 4m 115%
-- 4m 50%
+Main set 4x
+- 3m 95%
+- 1m 110%
+- 4m 55%
 
 Cooldown
 - 10m 50%
 ```
 
-Targets can be `60%`, `80-90%`, `Z2`, `200w`, `90% LTHR`, `95% Pace` or `4:30/km`.
+Targets can be `60%` (of FTP), `80-90%`, `Ramp 50-75%`, `Z2`, `200w`, `90% LTHR`, `95% Pace` or `4:30/km`.
 
-## Starter workouts
+### Plan it
 
-*Starter workouts*, listed by kind (recovery, endurance, threshold…), are there to copy. They're named after plants and animals by how high on the mountain they live: the harder the workout, the higher up.
+Tap a workout → **Add to the calendar** and pick the day. Or on the Calendar, tap a day → **Plan a workout**. Or type *plan saturday*.
+
+## The starter workouts' names
+
+They're named after plants and animals by how high on the mountain they live: the harder the workout, the higher up. The number is the dose.
 
 | Kind | Lives | Examples |
 |---|---|---|
-| Recovery | valley ground plants | Moss |
+| Recovery | valley floor | Moss |
 | Endurance | forest trees | Beech, Oak |
-| Tempo and sweet spot | treeline plants | Cirmolo (the Swiss stone pine) |
+| Tempo and sweet spot | treeline | Cirmolo (the Swiss stone pine) |
 | Threshold | mountain animals | Chamois, Ibex |
 | VO2max | birds | Eagle, Swift |
-| Anaerobic | animals that burst | Stoat, Peregrine |
-| The Beasts | the ones you don't mess with | Wolf, Bear |
+| Sprint and anaerobic | animals that burst | Stoat, Peregrine |
+| Beasts | the ones you don't mess with | Wolf, Bear |
 | Warm-ups | flowers, because they open | |
 
-The number after the name is the dose. Each description starts with one sentence about the species, then the workout with all its numbers. Type a workout's name, or what the work is called, to find it.
-
-## Planning them
-
-Tap a workout to add it to the calendar, or use **Plan a workout** on a day in the Calendar. Planned workouts show as blocks in the Calendar and on [[The Tree]]; heart-rate targets are drawn approximately. **Suggest** proposes real workouts for a day or a week from how today reads, the block you're in and what's already planned; the reasons are in [[Training Evidence]]. For whole weeks, see [[Training Plan]].
+Each description starts with a sentence about the species, then the workout and how to ride it. Type a name (*chamois*) or a kind (*threshold*) to find one.

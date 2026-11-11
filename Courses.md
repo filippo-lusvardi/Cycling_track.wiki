@@ -1,30 +1,43 @@
 # Courses
 
-**Routes** (type *percorsi*, or find it under *All*) plans bike routes that prefer the roads you already ride, and sends them to your bike computer.
+**Routes** (type *routes* or *percorsi*) draws bike routes that stick to the roads you already ride, shows their climbs, and sends them to your Garmin.
 
-## Planning a route
+## Draw a route
 
-- **New route**: tap the map to add checkpoints. Drag a checkpoint to move it, or drag the handle in the **Checkpoints** list to change the order. **Back to the start** closes a loop; **Undo** steps back.
-- **My roads** shows the roads you've ridden as a heat map, from cool for rare roads to red for everyday ones. Routes stick to them where the detour stays small.
-- **Cycle paths** routes on cycle paths where it can.
-- Each route shows distance, climbing, the **estimated** time (from your FTP and your recent rides) and the share on **your roads**.
-- **Altimetry** shows the gradient profile and the climbs. Tap a climb to zoom onto it; **Whole route** goes back.
+1. Tap **New** (or type *new route*). The map opens on your area, with **My roads** on: the roads you've ridden, from blue (rarely) to red (every day).
+2. **Tap the map where you start**, then where you want to pass. Each tap is a checkpoint; the route follows real roads between them, preferring yours.
+3. **Back to the start** closes the loop. **Undo** takes back the last change. **Cycle paths** prefers cycle paths.
 
-Routing uses the public [BRouter](https://brouter.de) server, with map data from OpenStreetMap.
+<img src="images/route-planner.png" width="300" alt="Drawing a route">
 
-## Suggest a ride
+4. Under the map: **distance**, **climbing**, the **estimated** time (from your FTP and your recent rides) and how much is on **your roads**.
+5. **Altimetry** shows the gradient profile. Below, every **climb** with its category, length and grade: tap one to zoom onto it.
+6. **Checkpoints** lists your stops. Drag the ⋮⋮ handle to reorder them, or ✕ to remove one.
 
-**Suggest a ride** takes a wish (how long or how far, which climbs, from where, on which roads) and proposes three different loops. It goes through climbs you already know when they fit, otherwise it draws loops out from the start on your roads. You can also type the wish: *giro di 1h con salite corte e ripide da qui*, *percorso di 60 km in piano da casa*. *Percorsi* opens the list, *nuovo percorso* the planner, and *percorso* + a saved route's name opens that route.
+<img src="images/route-climbs.png" width="300" alt="Climbs and checkpoints">
 
-## Sending it to your device
+7. Tap **Save**, give it a name, and it's in your routes on every device.
 
-A route goes out as a file:
+## Let Cirmolo suggest one
 
-- **FIT course** (Garmin's own format, read by Edge and watches, with ClimbPro working from its altitude). On a phone, share it to the Garmin Connect app; on a computer, download it, or copy it by USB into `GARMIN/NewFiles`.
-- **GPX** for anything else.
+1. Tap **Suggest a ride**.
+2. Choose **how long** (30 min to 3 h, or a distance), the kind of **climbs** (short, long, steep, gentle, flat, or a total elevation), where **from** (here, home, or a place), and the **roads** (mine, new ones too, cycle paths).
+3. Tap **Suggest three rides**. You get three different loops, each with its time, climbs and share on your roads. Tap **Open it** to see one on the planner.
 
-Checkpoints and each climb's foot and summit go in as course points.
+<img src="images/route-wish.png" width="280" alt="The wish"> <img src="images/route-proposals.png" width="280" alt="Three suggestions">
 
-## History
+You can also type the wish (in Italian for now): *giro di 1h con salite corte e ripide da qui*, *percorso di 60 km in piano da casa*.
 
-**Saved** routes stay in your account, on every device. Each one shows whether you've ridden it yet.
+## Send it to your Garmin
+
+Tap **Send to Garmin** on a route:
+
+<img src="images/route-garmin.png" width="300" alt="Send to Garmin">
+
+- **On a phone**: open the FIT course in the **Garmin Connect** app, which syncs it to your Edge or watch.
+- **On a computer**: **Download .fit**, then import it on connect.garmin.com → Courses, or copy it by USB into `GARMIN/NewFiles`.
+- **Download .gpx** for any other device or app.
+
+Checkpoints and each climb's foot and summit go into the file, so ClimbPro and the turn prompts work on the device.
+
+Routing uses the public [BRouter](https://brouter.de) server, with OpenStreetMap data.

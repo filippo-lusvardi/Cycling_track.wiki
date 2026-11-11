@@ -1,29 +1,52 @@
 # Getting Around
 
-At the foot of the screen (at the top on a desktop, where `/` opens it) are the tree, a line to type on, and the sprout. **All** lists every page.
+Everything in Cirmolo is one line away. At the bottom of the screen (at the top on a computer, where `/` opens it) there are three things:
 
-## Finding things
+- 🌳 **the tree** button: back home to [[The Tree]];
+- **Ask the tree…**: the line you type on;
+- 🌱 **the sprout**: [[The Garden]].
 
-Tap the line and type, in your own words and in either language: *sonno*, *vasi*, *marzo*, *gufo*, the name of an activity or a climb. You get up to three alternatives to choose from, closest to your thumb, ordered in part by your season. With nothing typed it offers what fits right now, and says when there's nothing left for today.
+## Find a page
 
-It all runs on the device, so it works offline and sends nothing anywhere.
+1. Tap **Ask the tree…**.
+2. Start typing, in English or Italian, in your own words: *calendar*, *segments*, *gear*, *october*, *owl*, the name of a climb.
+3. Up to three answers appear right above your thumb. Tap one, or press Enter for the first.
 
-## Getting answers
+With nothing typed it offers what fits right now (today's plan, your climbs). **All** at the right lists every page.
 
-- **Parameters** show their value in the row: *ftp*, *soglia*, *z2*, *fc max*, *fitness*, *peso*, *hrv*.
-- **Zones** (*zone*) opens Analysis → Zones: power and heart rate for cycling, pace and heart rate for running.
-- **A chart's name** (*eftp*, *durability*, *curva di potenza*, *sonno*) opens that chart alone. You can also ask for averages, such as *ore medie 2026*.
-- **A stretch of time** (*domani*, *sabato*, *ultimi 10 giorni*, *mese scorso*, *ottobre*, *2025*) opens a **recap**: what happened, how the body was and what's planned, with arrows to the stretch before or after.
-- **Your records**: *best* + a climb's name, *ultima* + a climb's name, *quante volte* + a climb's name, *best 20 min*, *best 10 km*, *ultima corsa*, *km quest'anno*, *uscita più lunga*, *prossima gara*, *cosa faccio oggi*, *perché*, *mangiare 3 ore*. Times come from the activities already analysed on the device, within the history set in Settings.
-- **A workout's name** (or name + day, like *cirmolo 60 sabato*) opens it among the suggestions.
-- **A forest's name**, after three letters, takes you into it.
+<img src="images/typing-empty.png" width="260" alt="Nothing typed"> <img src="images/typing-ftp.png" width="260" alt="Typing ftp">
 
-## Saving by typing
+## Ask a question
 
-*peso 70*, *grasso 15*, *sonno 7h 30*, *malattia oggi*, *fine malattia*, *2 brioche* each offer a row saying what will be saved. Choosing the row saves it (to intervals.icu, if you use it), and the message that follows has **Undo**. Gear works the same way (*nuova bici …*); see [[Gear]].
+The answer often shows right in the row, without opening anything:
 
-*Plan domani* (or *plan sabato*, *plan 12 novembre*) opens the Calendar on that day, ready to choose a workout. Routes can be asked for in words too; see [[Courses]].
+| Type | You get |
+|---|---|
+| *ftp*, *threshold*, *z2*, *max hr*, *fitness*, *weight*, *hrv*, *sleep* | the value |
+| *best stelvio*, *last stelvio*, *how many times stelvio* | your record, last time, or count on that climb |
+| *best 20 min*, *longest ride*, *km this year* (runs: *best 10 km*) | your records |
+| *last run*, *next race*, *what should I do today*, *why* | the answer and a link (*why* explains today's readiness) |
+| *eat 3 hours* | how much to eat on a 3-hour ride |
+| *stelvio at 250 W* | a time range for a climb at that power |
+| *hours by week*, *sleep*, *eftp*, *durability* | that chart alone |
+| *yesterday*, *last week*, *october*, *2025* | a recap of that stretch |
+
+<img src="images/typing-best.png" width="260" alt="Best time on a climb"> <img src="images/chart.png" width="260" alt="A chart opened by typing">
+
+## Save something by typing
+
+1. Type what happened: *weight 70.4*, *fat 15*, *sleep 7h 30*, *sick today*, *2 brioches*, *chain new*, *washed the bike*.
+2. A row says exactly what will be saved, with **SAVE** on the right. Nothing is saved until you tap it.
+3. After saving, a message with **Undo** appears for a few seconds.
+
+<img src="images/typing-save.png" width="300" alt="Saving weight by typing">
+
+With intervals.icu, wellness values are saved there.
+
+*plan saturday* (or *plan 12 november*) opens the Calendar on that day, ready to choose a workout. Route wishes work too: see [[Courses]].
 
 ## The Legend
 
-*Guida* or *legenda* opens the Legend. It labels a sample tree, and its **Search** tab explains everything on this page. It appears once on each device by itself.
+Type *legend* (or *guida*) to open it. It labels every part of a sample tree, and its **Search** tab lists everything you can type. It also opens by itself once on each device.
+
+<img src="images/legend.png" width="300" alt="The Legend">

@@ -1,17 +1,25 @@
 # The Garden
 
-The Garden is where the sports you do besides your main one grow (Settings → *How to read the garden*). It's one tap away from [[The Tree]], under the sky of the moment: the real time of day, with the moon at night. The weather is your form.
+The Garden grows the sports you do besides your main one. Tap the 🌱 sprout at the bottom right to get there.
 
-- It starts empty. The first activity of a new sport gives it a bed, with a vegetable picked at random among those not in use.
-- Every session of those sports in the last 8 weeks is a plant in its bed, its fruit ripening over the week after.
-- Tap a plant to open its activity.
+<img src="images/garden.png" width="280" alt="The Garden"> <img src="images/pantry.png" width="280" alt="The Pantry">
+
+## How it grows
+
+1. The first activity of a new sport gives it a **bed** with its name on a sign, and a vegetable picked for it.
+2. Every session of that sport in the last **8 weeks** is a plant in the bed. Its fruit ripens over the week after.
+3. Tap a plant to open its activity.
+
+The sky is the real time of day, and the weather is your form.
 
 ## The Pantry
 
-Older months go into the **Pantry**, a jar per month (type *dispensa*, or pinch out from the Garden). Tap a jar to list that month's activities and open it in the calendar.
+Older months go into the **Pantry**: one jar per month, filled with the colours of the sports you did. Type *pantry* or pinch out on the Garden to open it. Tap a jar to list that month's activities.
 
-## Settings
+## Change it
 
-- **What grows in the garden**: change a sport's vegetable, or remove the sport (it stays out until added again).
-- **Add a sport** adds one by hand, from the list or by a name of your own (padel, tennis…).
-- **Show the Garden**: tracking one sport only? Turn it off, and the Garden leaves the app and the sprouts leave the tree. Nothing is deleted.
+In **Settings → Tree & garden**:
+
+- **What grows in the garden**: change a sport's vegetable, or remove the sport.
+- **Add a sport** by hand, from the list or with your own name (padel, tennis…).
+- **Show the Garden** off if you only do one sport: the Garden and the sprouts on the tree disappear. Nothing is deleted.

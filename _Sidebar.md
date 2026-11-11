@@ -1,8 +1,10 @@
 **[[Home]]**
 
-**Using Cirmolo**
+**Start**
 - [[Getting Started]]
 - [[Getting Around]]
+
+**Using Cirmolo**
 - [[The Tree]]
 - [[The Garden]]
 - [[Activities and Analysis]]
@@ -12,8 +14,9 @@
 - [[Courses]]
 - [[Gear]]
 - [[Forest]]
-- [[Without intervals.icu|Without intervals icu]]
-- [[Thresholds and Zones]]
+- [[Settings and Zones]]
+
+**Help**
 - [[Your Data and Privacy]]
 - [[Troubleshooting]]
 

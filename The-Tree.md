@@ -1,27 +1,56 @@
 # The Tree
 
-The Tree is the first page. It grows from your [[main sport|Getting Started]]: the trunk and the crown count all your training, and the sports of [[The Garden]] show as a small sprout on that day's bark. Settings → *How to read the tree* explains its seasons, sky and branches.
+The Tree is the home screen. It grows from your main sport: each recent activity is a branch, older weeks fold into the trunk, and the crown shows how ready you are today.
 
-On the Tree, a week's branch opens that week's recap and a month's name opens that month's (see [[Activities and Analysis]]).
+<img src="images/tree-home.png" width="300" alt="The Tree">
+
+## Read it in ten seconds
+
+From the top:
+
+1. **Today's session**, if one is planned (here *Oak 180 · 3h 00m*). Tap it to open the workout.
+2. **The card**: the date and the training block you're in, today's **season** (how ready you are, from winter = rest to summer = ready for intensity), and the **ceiling** for easy days (*Stay under 199 W · 150 bpm*).
+3. **Something is changing · tap to see** appears when a trend over several days is worth watching.
+4. **Readiness, Fitness, Fatigue, Form**: today's numbers.
+5. **The crown and sky** draw the same thing: blossom and sun when you're fresh, bare branches and grey sky when you're tired. Wind in the crown means a trend to watch.
+6. **Branches**: your last five days of activities, with name, day, time and load. Tap one to open it. Below, **By week** and the months: tap a week or a month for its recap.
 
 ## Today
 
-The card on the crown shows today's numbers. Tap it for **Today**. At the top is whatever matters most today: sick or injured, a planned session, the training already done, or the advice and race text. Below it come readiness, what to keep an eye on, what's coming, the parts of the score, the morning check-in, and sick or injured.
+Tap the card to open **Today**:
 
-## What else it shows
+<img src="images/today.png" width="300" alt="Today">
 
-- **Knots** for days ill or injured, from *Sick* / *Injured* events in the intervals.icu calendar. Mark today from the crown's sheet, or a past run of rest days by tapping it.
-- **Wind** in the crown when a trend over several days is worth watching (HRV below your usual for a week, high fatigue or stress on most recent check-ins, short nights), before it shows in readiness.
-- **Today's ceiling** on easy and endurance days: the power (or pace) and heart rate to keep to, from your zones.
-- **Training focus**: what to train in the current block (base, high aerobic, VO2max, anaerobic, sprint). It weighs every race in the next 20 weeks (A more than B and C, nearer more than later) against the gaps in your own power curve, puts the base first when it's weak, and tapers around races. Add races in **Calendar → a day → Add race** with their discipline (road or MTB), kind, estimated time (time trials and hill climbs) and sprint finish. They're saved to intervals.icu as A/B/C races, with Cirmolo's details as readable lines in the description.
-- **Birds**: each brioche eaten on a ride (*2 brioche* in the typing line) lands as a bird on its branch.
+- **Today's session**, with its blocks, duration, load and how much to eat (in brioches).
+- **Readiness** and what it means for today.
+- **Worth watching**: trends such as *HRV below your usual for a week*.
+- **Coming up**: tomorrow and the next planned sessions.
+- **What's in the score**: the parts of readiness (open it to see each one).
+- **Edit today's check-in**, and **Sick** / **Injured** if you're not riding today.
+
+## The morning check-in
+
+Each morning Cirmolo asks a few short questions: how you slept, how tired, stressed and sore you feel. Your answers, HRV, sleep, form and how your recent activities felt make the crown. You can turn the check-in off in **Settings → Tree & garden**: the crown then comes from the rest.
 
 ## How it felt
 
-Each activity's page asks how it went, from Strong to Weak (saved as intervals.icu's *Feel*; you can also type *sensazione buona*). The last three days' ratings, today's most, are part of the crown, and they can move the sky by a few points of form. Unrated activities have no say.
+After each activity, rate it on its page from **Strong** to **Weak** (see [[Activities and Analysis]]). The last three days' ratings, today's most, are part of the crown. Unrated activities have no say.
 
-## Settings → Tree
+## Sick or injured
 
-- **Quiet tree** hides the scores on the tree until you tap.
-- **Morning check-in** can be turned off. The crown then comes from HRV, sleep, form and how your activities felt. A check-in skipped for a day works the same way: its part drops out and the others share its weight.
-- **Phone launcher**: **Create link** gives a link that a phone launcher (like Minimal) reads today's season from, to take its colour. Whoever has the link sees the season and nothing else; **Stop** deletes it. The season goes out when Cirmolo works out today's tree, on any device, at most once a day unless it changes.
+1. Open **Today** and tap **Sick** or **Injured**, or type *sick today*.
+2. The day shows as a knot in the trunk and readiness stops asking for training.
+3. To mark a past run of days, tap the rest days on the tree.
+
+## Races and the training focus
+
+Add races in **Calendar → a day → Race** (A, B or C, with the discipline and kind). Cirmolo weighs every race in the next 20 weeks against the gaps in your power curve and picks the block to train (base, high aerobic, VO2max, anaerobic, sprint): it's the word after the date on the card.
+
+## Settings → Tree & garden
+
+<img src="images/settings-tree.png" width="300" alt="Settings → Tree & garden">
+
+- **Morning check-in** on or off.
+- **Hide scores on the tree**: numbers stay hidden until you tap.
+- **Colours of today's tree**: the whole app takes today's season colour.
+- **Phone launcher → Create link**: a link a launcher (like Minimal) can read today's season from, and nothing else. **Stop** deletes it.

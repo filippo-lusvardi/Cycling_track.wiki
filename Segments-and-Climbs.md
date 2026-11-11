@@ -1,21 +1,40 @@
 # Segments and Climbs
 
-**Segments** finds the climbs in your own activities and follows every pass you make on them. The analysis runs on the device: the first time, each outdoor activity in the history you chose (Settings) is downloaded once, then only new ones.
+Cirmolo finds the climbs in your own rides and follows every time you go up them.
 
-## The list
+## Your climbs
 
-- **Auto-detected** climbs need at least two rides through them.
-- **Starred** and **Saved** climbs stay at the top. **Manual** segments are ones you marked yourself, from an activity's page (*Segment start* / *Segment finish*).
-- Search by name with `/`. Names come from OpenStreetMap, looked up a little at a time while the app is open; you can **Rename** any segment.
-- Cycling and running each have their own list.
+Type *segments* or *my climbs*.
 
-## A segment's page
+<img src="images/segments-list.png" width="300" alt="Segments">
 
-- Length, average grade, **best time** and number of **efforts**, over the last year or all history.
-- The route on the map with its gradient profile.
-- **Progression**: time or power on each pass, with a trend line ("faster is higher").
-- **All efforts**, with date, time, and power or pace.
-- **Race against the PR**: two efforts replayed on one clock, with dots racing along the map and the profile, and the live gap.
-- The **summit book**: like the notebook in the box on an Alpine summit, every ascent signed in order, with chapters by year. Cairns mark the record and the records it beat.
+1. **Cycling / Running** at the top switches sport.
+2. **All**, **Starred**, **Saved**, **Auto** filter the list. *Auto* climbs are found by themselves once you've ridden them at least twice.
+3. The map shows them all. **Search segments** finds one by name. Names come from OpenStreetMap and fill in while the app is open.
+4. Tap ☆ to star a climb: starred climbs stay at the top and can be shared in a forest.
 
-Type *best*, *ultima* or *quante volte* + a climb's name to get the answer in the typing line (see [[Getting Around]]). For a climb ahead, ask *quanto ci metto sul manghen*, *manghen a 250 W* or *che potenza per stare sotto 1h sul manghen*: the answer comes from your weight, your power curve and your own passes, and it's a range, never to the second. Climbs can be shared in a [[Forest]].
+The first visit analyses all your outdoor rides on the device (see [[Getting Started]]). After that, new rides are matched as they arrive.
+
+## A climb's page
+
+<img src="images/segment-top.png" width="280" alt="A climb"> <img src="images/segment-progression.png" width="280" alt="Progression">
+
+- **Length, average grade, best time, efforts.** ✏️ renames it, ☆ stars it.
+- **Route**: the map and gradient profile. **Race** replays any two of your efforts side by side, with the live gap.
+- **Progression**: your time (or power) on each ascent, with a trend. Faster is higher. Drag to zoom.
+- **Summit book**: like the notebook in the box on an Alpine summit, every ascent signed in order, by year. 🏆 marks the record; ✏️ adds a note.
+
+<img src="images/summit-book.png" width="300" alt="Summit book">
+
+## Mark your own segment
+
+On an activity's page, in **Map, elevation & climbs**, tap **+ Segment**, then tap its start and finish on the map. Optionally give it a name and **Save**. It's matched against all your past rides.
+
+## Ask about a climb
+
+| Type | You get |
+|---|---|
+| *best stelvio* | your best time, the date and power |
+| *last stelvio* | the last time |
+| *how many times stelvio* | how many ascents this year |
+| *stelvio at 250 W* | how long it would take at that power, as a range |
